@@ -29,6 +29,16 @@ The backs of *Landvættirnar fjórar* use a p5.js sketch to wind the text into a
 
 ---
 
+### Symbol images (2021)
+
+<img src="symbol-images/symbol-image-2021-03.png" width="98%">
+
+<img src="symbol-images/symbol-image-2021-01.png" width="48%"> <img src="symbol-images/symbol-image-2021-04.png" width="48%">
+
+Generative symbol images from March 2021, where photographs are redrawn as grids of typographic symbols. All four are in [`symbol-images`](symbol-images).
+
+---
+
 ## What's here
 
 **Type effects** (single scripts in the top folder). Select a text frame in InDesign, then run one of these to randomise each word or letter:
