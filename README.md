@@ -1,6 +1,6 @@
-# basiljs
+# Generative Graphic Design
 
-Generative graphic design scripts for Adobe InDesign, written with [basil.js](https://basiljs.ch/). Used in teaching graphic design students at the Iceland University of the Arts to treat layout and typography as something you can program.
+Generative graphic design scripts for Adobe InDesign, written with [basil.js](https://basiljs.ch/), and printed work made with them, with p5.js and with printing machines from the [Portable Printer Archive](https://github.com/samtreesandbushes/portable-printer-archive). The scripts are used in teaching graphic design students at the Iceland University of the Arts to treat layout and typography as something you can program.
 
 <img src="docs/type-effects.jpg" width="48%"> <img src="docs/rotated-frames.jpg" width="48%">
 <img src="docs/layout.jpg" width="48%"> <img src="docs/automated-book.jpg" width="48%">
