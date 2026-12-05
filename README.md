@@ -25,7 +25,11 @@ The sleeve of Guðmundur Steinn Gunnarsson's *Sinfónía* LP on Traktorinn, also
 
 <img src="docs/covers/sinfonia-cd-r.jpg" width="48%">
 
-Hand-made, one-of-a-kind sleeves for Guðmundur Steinn Gunnarsson's albums *Stífluhringurinn* (with Caput Ensemble, 2024) and *Sinfónía*: clip art, drawings and type collaged and printed with stencil duplicators and spray paint, often over old record sleeves. Above: a *Stífluhringurinn* CD, a *Stífluhringurinn* LP, and the *Sinfónía* CD-R with its title set in shuffled typefaces. All 17 photos are in [`docs/covers`](docs/covers).
+Hand-made, one-of-a-kind sleeves for Guðmundur Steinn Gunnarsson's albums *Stífluhringurinn* (with Caput Ensemble, 2024) and *Sinfónía*: clip art, drawings and type collaged and printed with stencil duplicators and spray paint, often over old record sleeves. Above: a *Stífluhringurinn* CD, a *Stífluhringurinn* LP, and the *Sinfónía* CD-R with its title set in shuffled typefaces. All 21 photos are in [`docs/covers`](docs/covers).
+
+<img src="docs/covers/landvaettirnar-back-peach.jpg" width="48%"> <img src="docs/covers/landvaettirnar-back-inside.jpg" width="48%">
+
+The backs of *Landvættirnar fjórar* use a p5.js sketch to wind the text into a spiral: a passage from the saga of Ólafur Tryggvason about the land wights who guard Iceland, printed in blue alongside stamped cars, a figure and paper clips. More photos are in [`docs/covers`](docs/covers).
 
 ---
 
