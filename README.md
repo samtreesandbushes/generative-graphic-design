@@ -49,7 +49,7 @@ The backs of *Landvættirnar fjórar* use a p5.js sketch to wind the text into a
 
 **AutomatedBook2022/**: builds a multi-page book from a JSON file of titles, captions and images (`data/book_content3.json` and `data/images/`). `basicBook.jsx` is the simplest version, `10pageExample.jsx` a fuller one, and `example001.pdf` shows the output.
 
-**comic/**: a generative comic. Open `comic/blank.indd` first, then run `comic_singlePage.jsx` or `comic_multiplePages.jsx`. Panels are filled from the images and text in `comic/data/`.
+**comic/**: a generative comic, *Romeo and filing cabinet*, made for [NaNoGenMo](https://nanogenmo.github.io/). Open `comic/blank.indd` first, then run `comic_singlePage.jsx` or `comic_multiplePages.jsx`. Panels are filled from the images and text in `comic/data/`.
 
 ## Running the scripts
 
