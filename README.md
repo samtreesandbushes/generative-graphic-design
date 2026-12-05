@@ -17,7 +17,7 @@ Generative graphic design scripts for Adobe InDesign, written with [basil.js](ht
 
 <img src="docs/traktorinn-sinfonia.jpg" width="48%">
 
-The sleeve of Guðmundur Steinn Gunnarsson's *Sinfónía* LP on Traktorinn, also laid out with basil.js and printed with a mimeograph.
+The sleeve of Guðmundur Steinn Gunnarsson's *Sinfónía* LP on Traktorinn, also laid out with basil.js and printed with a hacked Duplo.
 
 ### Album covers
 
