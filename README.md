@@ -15,10 +15,6 @@ Generative graphic design scripts for Adobe InDesign, written with [basil.js](ht
 
 *Non Flowers* (2021), a limited-edition book I designed for Thomas Pausz (content and production by Thomas Pausz), with contributions from Erik Sjödin, Dr Shannon Olsson, Ségolène Guinard and Vikram Pradhan: pages laid out with basil.js and p5.js and printed on a risograph in Iceland. It was shown in [*Interspecies Futures*](https://interspecieslibrary.com/Non-Flowers-1), curated by Oscar Salguero at the Center for Book Arts, New York. More on the book's generative images and type is in the [non-flowers](https://github.com/samtreesandbushes/non-flowers) repository.
 
-<img src="docs/traktorinn-sinfonia.jpg" width="48%">
-
-The cover of Guðmundur Steinn Gunnarsson's *Sinfónía* CD on Traktorinn, also laid out with basil.js and printed with a mimeograph.
-
 ### Album covers
 
 <img src="docs/covers/stifluhringurinn-cd-02.jpg" width="48%"> <img src="docs/covers/stifluhringurinn-lp-11.jpg" width="48%">
